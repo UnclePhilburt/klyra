@@ -7,6 +7,7 @@ import { useSession } from "../useSession";
 
 const pages = [
   ["Games", "/games/"],
+  ["Fatewright", "https://tabletop.klyra.lol/"],
   ["News", "/news/"],
   ["Community", "/community/"],
   ["Store", "/store/"],
